@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
 ![Pandas](https://img.shields.io/badge/pandas-2.0-red)
 ![Seaborn](https://img.shields.io/badge/seaborn-0.12-green)
-![MySQL](https://img.shields.io/badge/MySQL-8.0-orange)
 
 **Анализ данных о поездках такси в Перу** — исследование поведения пользователей и водителей, сравнение платформ, сезонности, пунктуальности и факторов, влияющих на отток.
 
